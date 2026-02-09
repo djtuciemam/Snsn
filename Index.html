@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BLACK TEAM – Amiga Rulez</title>
+
+<style>
+body {
+  background: black;
+  color: #00ff00;
+  font-family: monospace;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+a {
+  color: #00ffff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ff00ff;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.logo {
+  text-align: center;
+  animation: blink 1s infinite;
+}
+
+.logo img {
+  max-width: 300px;
+  image-rendering: pixelated;
+}
+
+h1, h2 {
+  color: #00ffff;
+  border-bottom: 1px dashed #00ff00;
+}
+
+.section {
+  margin-top: 40px;
+}
+
+ul {
+  list-style-type: square;
+}
+
+.footer {
+  margin-top: 60px;
+  font-size: 12px;
+  text-align: center;
+  color: #888;
+}
+
+/* Migający efekt jak w demach */
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+.menu {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: black;
+  padding: 10px 0;
+  text-align: center;
+  border-bottom: 1px dashed #00ff00;
+  z-index: 999;
+}
+
+.menu a {
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+</style>
+</head>
+
+<body>
+
+<div class="menu">
+  <a href="#about">About</a>
+  <a href="#crew">Crew</a>
+  <a href="#tools">Tools</a>
+  <a href="#join">Join</a>
+  <a href="#greets">Greets</a>
+</div>
+
+<div class="container">
+
+<div class="logo">
+  <img src="BLACKTEAMLOGO.png" alt="BLACK TEAM LOGO">
+  <h1>BLACK TEAM</h1>
+  <p>AMIGA · TRACKERS · DEMOSCENE</p>
+</div>
+
+<div id="about" class="section">
+<h2>ABOUT</h2>
+<p>
+BLACK TEAM is an underground Amiga-oriented crew.<br>
+Oldschool values, tracker music, demo scene spirit.<br>
+No trends. No bullshit. Just real stuff.
+</p>
+</div>
+
+<div id="crew" class="section">
+<h2>CREW</h2>
+<ul>
+  <li>DJ TU CIE MAM – music / trackers / Amiga</li>
+  <li>(more members coming soon)</li>
+</ul>
+</div>
+
+<div id="tools" class="section">
+<h2>MUSIC & TOOLS</h2>
+<ul>
+  <li>Amiga</li>
+  <li>ProTracker / FastTracker / MadTracker</li>
+  <li>BassoonTracker (mobile)</li>
+</ul>
+</div>
+
+<div id="join" class="section">
+<h2>JOIN BLACK TEAM</h2>
+<p>
+We are looking for musicians, coders, pixel artists, demo freaks.
+</p>
+<p>
+Mail: <b>djtuciemam@gmail.com</b><br>
+Discord: <b>djtuciemam</b><br>
+Instagram: <b>DJTUCIEMAM OFFICIAL</b>
+</p>
+</div>
+
+<div id="greets" class="section">
+<h2>GREETS</h2>
+<p>
+All Amiga users.<br>
+All demo scene survivors.<br>
+PC users – you know the joke 😉
+</p>
+</div>
+
+<div class="footer">
+<p>
+AMIGA RULEZ FOREVER · BLACK TEAM © 2026
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
